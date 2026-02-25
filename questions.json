@@ -1,0 +1,346 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Knowing Numbers",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Neha says that in the number 6.203, the digit 2 is in the ones place.<br> Is she correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No, it’s in the tenths place" },
+      { "text": "No, it's in the hundredths place" },
+      { "text": "No, it's in the thousandths place" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Anaya wrote the number 3,406 in expanded form as 3,000 + 40 + 6.<br> Identify the error.",
+    "options": [
+      { "text": "She added 40 instead of 400" },
+      { "text": "She added one extra zero thousands place" },
+      { "text": "It’s correct" },
+      { "text": "She added 40 instead of 60" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "A farmer sold 7.08 litres of milk on Monday and 7.8 litres on Tuesday. On which day did he sell more?",
+    "options": [
+      { "text": "Monday" },
+      { "text": "Tuesday" },
+      { "text": "Same" },
+      { "text": "Cannot be determined" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Your friend arranged numbers as: 5.2, 5.02, 5.12. He says they are in ascending order. Is he right?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No, correct order is 5.02, 5.12, 5.2" },
+      { "text": "No, correct order is 5.02, 5.2, 5.12" },
+      { "text": "No, correct order is 5.2, 5.12, 5.02" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Ritika read that \"Nine and seventy-two thousandths\" is a decimal number.<br> Which of the following correctly shows it?",
+    "options": [
+      { "text": "97.2" },
+      { "text": "9.72" },
+      { "text": "9.072" },
+      { "text": "9.0072" }
+    ],
+    "answer": 2
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Addition And Subtraction Of Whole Numbers",
+        "questions": [
+  {
+    "questionNo": 6,
+    "question": "Aman solved: 500 - 285 by first doing 500 - 300 = 200, then adding back 15.<br> Is his method correct?",
+    "options": [
+      { "text": "Yes, it’s compensation" },
+      { "text": "No, he should subtract 15, not add" },
+      { "text": "Yes, but he should subtract 20" },
+      { "text": "No, because it's a multiplication problem" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Tara says: \"To find 6,000 – 2,375, I’ll break it as (6,000 – 2,000), (0 – 300), (0 – 70), and (0 – 5)\".<br> What problem will she face?",
+    "options": [
+      { "text": "No mistake" },
+      { "text": "She should use multiplication" },
+      { "text": "Can't subtract from zero without borrowing" },
+      { "text": "She should add instead" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Rhea breaks 546 into parts as 500 + 40 + 6. She wants to add it to 378. What is the correct next step?",
+    "options": [
+      { "text": "Add 500 + 300, then 40 + 70, then 6 + 8" },
+      { "text": "Add 546 + 378 directly" },
+      { "text": "Add 500 + 370, then 40 + 80, then 6 + 8" },
+      { "text": "Add 500 + 300, then 40 + 80, then 6 + 70" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "What number should go in the blank?<br> 615 - ______ = 240 - 75",
+    "input": [""],
+    "answer": ["450"]
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of the following is the correct compensation method for solving 246 − 197?",
+    "options": [
+      { "text": "246 − 197 = 49 directly" },
+      { "text": "246 − 190 = 56, then add 7" },
+      { "text": "246 − 100 = 46, then subtract 3" },
+      { "text": "246 − 200 = 46, then add 3" }
+    ],
+    "answer": 3
+  }
+]
+             
+      },
+      {
+        "heading": "Multiplication Of Whole Numbers",
+        "questions": [
+  {
+    "questionNo": 11,
+    "question": "Aman found 24 × 6 by splitting 24 into 20 + 4<br> What is his next step?",
+    "options": [
+      { "text": "(20 × 6) + (4 × 6)" },
+      { "text": "(20 + 6) × 4" },
+      { "text": "24 + 6" },
+      { "text": "24 × 4 + 6" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Which number will make the equation true:<br> 3 × ______ = 9 + 6?",
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 13,
+    "question": "Multiply the place value of digit 5 in 508 by 6.",
+    "options": [
+      { "text": "30" },
+      { "text": "300" },
+      { "text": "3000" },
+      { "text": "30000" }
+    ],
+    "answer": 2
+  },
+  {
+  "questionNo": 14,
+  "displayType": "area-model",
+  "question": "Complete the given model and hence find the product of 29 × 48.",
+  "parts": {
+    "topLabels": ["40", "8"],
+    "sideLabels": ["20", "9"]
+  },
+  "input": ["", "", "", "", ""],
+  "answer": ["800", "160", "360", "72", "1392"]
+},
+  {
+    "questionNo": 15,
+    "question": "You are given the expression 4 × 25 × 3<br> Which method helps you solve it the fastest?",
+    "options": [
+      { "text": "A) 4 × 25 = 100, then 100 × 3" },
+      { "text": "B) 25 × 3 = 75, then 75 × 4" },
+      { "text": "Both A and B" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  }
+]
+           
+      },
+      {
+        "heading": "Division Of Whole Numbers",
+        "questions": [
+  {
+    "questionNo": 16,
+    "question": "Dev solved: 480 ÷ 12 = 40. His friend says he used multiplication to check it. Which equation did he use?",
+    "options": [
+      { "text": "40 × 12 = 480" },
+      { "text": "480 × 12 = 40" },
+      { "text": "12 ÷ 40 = 480" },
+      { "text": "40 + 12 = 52" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "Priya had 28 candies and shared them among 6 friends. Later, she got 20 more candies and gave them to 4 friends. Did both groups get the same amount and leftovers?",
+    "options": [
+      { "text": "Same amount, same leftovers" },
+      { "text": "Same amount, different leftovers" },
+      { "text": "Different amount, same leftovers" },
+      { "text": "Different amount and different leftovers" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": "A truck carries 50 bags of soil per trip. If there are 305 bags to transport, how many trips are required?<br><br>Answer: ______",
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 19,
+    "question": "Which of the following satisfies<br> Dividend = Divisor × Quotient + Remainder?",
+    "options": [
+      { "text": "60 = 7 × 8 + 4" },
+      { "text": "63 = 9 × 6 + 5" },
+      { "text": "47 = 5 × 9 + 1" },
+      { "text": "74 = 8 × 8 + 8" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": "Fill in the blank in the equation:<br> 121 = ______ × 15 + 1",
+    "input": [""],
+    "answer": ["8"]
+  }
+]
+
+                 
+      },
+      {
+        "heading": "Multiplication And Division Of Decimals",
+        "questions": [
+  {
+    "questionNo": 21,
+    "question": "What should you type on the calculator to change the number on screen from 9.05 to 90.5?<br><drop>______</drop> ______",
+    "type": "drop-down",
+    "operators": ["+","-","×","÷"],
+    "input": ["",""],
+    "answer": ["×","10"]
+  },
+  {
+    "questionNo": 22,
+    "question": "Choose 10, 100, or 1000 to complete the following: <br>1.4 × ______ ÷ 10 = 140",
+    "input": [""],
+    "answer": ["1000"]
+  },
+  {
+    "questionNo": 23,
+    "question": "If we put = sign in the blank, the following mathematical sentence becomes correct:<br> 0.9 × 100 ____ 900.00 ÷ 10<br> State whether the above statement is True or False.",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 24,
+    "question": "What is the product of 0.427 and 35?",
+    "options": [
+      { "text": "A) 14.945" },
+      { "text": "B) 1.4945" },
+      { "text": "C) 14.94" },
+      { "text": "Both A and B" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "A wire is 225.6 meters long. It is cut into pieces of 25 meters each. How many full 25 meter pieces will be formed?",
+    "options": [
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "6" }
+    ],
+    "answer": 2
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Estimation",
+        "questions": [
+  {
+    "questionNo": 26,
+    "question": "A number rounded to the nearest hundred is 3,500.<br> Which of the following could it be?",
+    "options": [
+      { "text": "3,460" },
+      { "text": "3,549" },
+      { "text": "3,450" },
+      { "text": "All of the above" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 27,
+    "question": "Estimate the product of 299 × 5.",
+    "options": [
+      { "text": "1,000" },
+      { "text": "1,500" },
+      { "text": "1,250" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 28,
+    "question": "Round 4.376 to the nearest hundredth.",
+    "options": [
+      { "text": "4.37" },
+      { "text": "4.38" },
+      { "text": "4.377" },
+      { "text": "4.375" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 29,
+    "question": "What is 5.6 ÷ 4?<br> Round the answer to the nearest tenth.",
+    "options": [
+      { "text": "1.4" },
+      { "text": "14.0" },
+      { "text": "14.1" },
+      { "text": "13.9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 30,
+    "question": "Find the product of 2.4 × 1.6<br> Round the answer to the nearest whole number.",
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 2
+  }
+]
+
+                 
+      }
+  ]
+}
